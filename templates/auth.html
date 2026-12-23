@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>To-do lists: sign in</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="auth">
+<main class="card">
+  <h1>To-do lists</h1>
+  <p class="muted" id="intro">Sign in to see your lists.</p>
+  <div class="tabs" role="tablist">
+    <button type="button" role="tab" id="tab-login" aria-selected="true">Sign in</button>
+    <button type="button" role="tab" id="tab-signup" aria-selected="false">Create account</button>
+  </div>
+  <form id="form" novalidate>
+    <label for="login">Email or username</label>
+    <input id="login" name="login" autocomplete="username" autocapitalize="none" spellcheck="false">
+    <p class="field-error" id="err-login" role="alert"></p>
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" autocomplete="current-password">
+    <p class="hint" id="pw-hint" hidden>At least 8 characters.</p>
+    <p class="field-error" id="err-password" role="alert"></p>
+    <p class="form-error" id="err-form" role="alert"></p>
+    <button class="primary" type="submit" id="submit">Sign in</button>
+  </form>
+</main>
+<script src="/static/auth.js"></script>
+</body>
+</html>

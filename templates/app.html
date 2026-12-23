@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My to-do lists</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <strong>To-do lists</strong>
+  <span class="grow"></span>
+  <span class="muted" id="who"></span>
+  <button type="button" id="logout">Sign out</button>
+</header>
+<div class="layout">
+  <nav class="side" aria-label="Your lists">
+    <form id="new-list" class="row" novalidate>
+      <label for="new-list-name" class="sr">New list name</label>
+      <input id="new-list-name" placeholder="New list name" maxlength="100" autocomplete="off">
+      <button class="primary" type="submit">Add</button>
+    </form>
+    <p class="field-error" id="err-list" role="alert"></p>
+    <ul id="lists" class="lists"></ul>
+    <p class="muted empty" id="no-lists" hidden>You have no lists yet. Create your first one above.</p>
+  </nav>
+  <main class="main" id="main" aria-live="polite"></main>
+</div>
+<dialog id="confirm">
+  <form method="dialog">
+    <p id="confirm-text"></p>
+    <div class="row end">
+      <button value="cancel">Cancel</button>
+      <button value="ok" class="danger" id="confirm-ok">Delete</button>
+    </div>
+  </form>
+</dialog>
+<script src="/static/app.js"></script>
+</body>
+</html>
